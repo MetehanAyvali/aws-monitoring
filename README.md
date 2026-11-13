@@ -38,7 +38,7 @@ EC2 → CloudWatch → SNS → E-posta
 ### Deploy
 
 ```bash
-git clone https://github.com/kullanici-adin/aws-monitoring.git
+git clone https://github.com/MetehanAyvali/aws-monitoring.git
 cd aws-monitoring/terraform
 terraform init
 terraform apply -var="alert_email=senin@email.com"
